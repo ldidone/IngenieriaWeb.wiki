@@ -63,11 +63,35 @@
 * **Regulador**: Serán los encargados de controlar el contenido en la página.
 
 ## Perfiles de usuario:
+### Perfil 1
+* Name: Luis Chiabotto
+* Edad: 28
+* Ocupación: Empleado administrativo
+* Comidas preferidas: Asado
+* Expectativas en el sitio: Encontrar deliverys que le lleven pedidos de su parrillada favorita.
+* Medios de transporte: Auto
+* Dispositivo del que entra: Computadora de escritorio, con Windows 10, 4GB de ram y procesador i3
+* Conocimientos de informática: Basicos. Maneja herramientas de trabajo en oficina y navega por la web 
 
-1. **Jóvenes y estudiantes**: éste tipo de personas accederán al sitio debido a que suelen encontrarse más cómodos realizando compras vía internet, por lo que esperamos que integrar nuestro servicio a su rutina no represente una curva de aprendizaje muy amplia. 
-2. **Locales sin servicios de delivery**: éste tipo de usuario verá una motivación comercial al emplear el sitio, pues podrá extender su mercado gracias a la posibilidades que se le ofrecen. 
-3. **Empleados de oficinas**: debido a sus horarios y a la imposibilidad de dejar el puesto laboral, éstos usuarios verán una ventaja al emplear el sitio ya que tendrán más lugares para seleccionar sus alimentos, ya que el transporte no será un impedimento para dicha selección.
-4. **Perfil de usuario adicional: Taxistas o deliverys**: éste tipo de usuarios, por su trabajo, suelen pasar gran cantidad de tiempo en la calle y disponen de vehículo, con lo cual podrán encontrar en el sitio un interés comercial.
+### Perfil 2
+* Name: Carolina Baronetti
+* Edad: 22
+* Ocupacion: Estudiante
+* Comidas preferidas: Snacks y comida chatarra
+* Expectativas en el sitio: Encontrar deliverys disponibles en cualquier horario
+* Medios de transporte: Moto
+* Dispositivo del que entra: Smartphone. Samsung Galaxy S8
+* Conocimientos de informática: Manejo fluido de un smartphone
+
+### Perfil 3
+* Name: Santiago Castellano
+* Edad: 23
+* Ocupacion: Desempleado
+* Comidas preferidas: Papas con mayonesa
+* Expectativas en el sitio: Poder trabajar de delivery en sus tiempos libres
+* Medios de transporte: Moto
+* Dispositivo del que entra: Smartphone. Motorola Moto G4 Plus
+* Conocimientos de informática: Manejo basico de un smartphone
 
 
 # 4. Escenarios de uso:
